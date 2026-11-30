@@ -1,5 +1,16 @@
-Noteworthy changes in version 1.62 (unreleased) [C42/A42/R_]
+Noteworthy changes in version 1.62 (2026-11-30) [C43/A43/R0]
 -----------------------------------------------
+
+ * w32: New function gpgrt_w32_set_errno to establish a standard
+   mapping of Windows error codes to ERRNO values.  [eEe5148b9549]
+
+ * New keywords "upcase" and "nolf" for gpgrt_log_printhex.
+
+ * Detect GNU Hurd thread feature correctly.  [T8430]
+
+ * estream: Skip the read-only stream when IN_ATEXIT is true.  [T8518]
+
+ * Fix gpgrt_ftrylockfile.  [T8519]
 
  * Interface changes relative to the 1.60 release:
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
